@@ -1,0 +1,607 @@
+<!doctype html>
+<html
+  lang="en"
+  class="page"
+  id="top"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Creative Bakery</title>
+    <meta
+      name="description"
+      content="Creative Bakery landing page with responsive layout, product cards, about section, and contact footer."
+    />
+    <link
+      rel="icon"
+      href="/layout_creativeBakery/assets/cookie-hero-BdY4-tau.svg"
+    />
+    <script type="module" crossorigin src="/layout_creativeBakery/assets/index-BAYy3koK.js"></script>
+    <link rel="stylesheet" crossorigin href="/layout_creativeBakery/assets/index-B5uzxiB6.css">
+  </head>
+  <body class="page__body">
+    <header
+      class="header"
+      id="home"
+    >
+      <div class="header__inner">
+        <a
+          class="logo header__logo"
+          href="#top"
+          aria-label="Creative Bakery home"
+        >
+          Bakerlab
+        </a>
+
+        <button
+          class="header__burger"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+
+        <nav
+          class="nav header__nav"
+          aria-label="Main navigation"
+        >
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#products"
+              >
+                Products
+              </a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#about"
+              >
+                About Us
+              </a>
+            </li>
+            <li class="nav__item">
+              <a
+                class="nav__link"
+                href="#blog"
+              >
+                Blog
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <a
+          class="header__contact"
+          href="#contact"
+        >
+          <img
+            class="header__contact-icon"
+            src="data:image/svg+xml,%3csvg%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M18%2013.42V16.956C18.0001%2017.2092%2017.9042%2017.453%2017.7316%2017.6382C17.559%2017.8234%2017.3226%2017.9363%2017.07%2017.954C16.633%2017.984%2016.276%2018%2016%2018C7.163%2018%200%2010.837%200%202C0%201.724%200.015%201.367%200.046%200.93C0.0637224%200.677444%200.176581%200.441011%200.361804%200.268409C0.547026%200.0958068%200.790823%20-0.000114433%201.044%202.56579e-07H4.58C4.70404%20-0.000125334%204.8237%200.045859%204.91573%200.12902C5.00776%200.212182%205.0656%200.326583%205.078%200.45C5.101%200.68%205.122%200.863%205.142%201.002C5.34073%202.38892%205.748%203.73783%206.35%205.003C6.445%205.203%206.383%205.442%206.203%205.57L4.045%207.112C5.36445%2010.1865%207.81455%2012.6365%2010.889%2013.956L12.429%2011.802C12.4919%2011.714%2012.5838%2011.6509%2012.6885%2011.6237C12.7932%2011.5964%2012.9042%2011.6068%2013.002%2011.653C14.267%2012.2539%2015.6156%2012.6601%2017.002%2012.858C17.141%2012.878%2017.324%2012.9%2017.552%2012.922C17.6752%2012.9346%2017.7894%2012.9926%2017.8724%2013.0846C17.9553%2013.1766%2018.0012%2013.2961%2018.001%2013.42H18Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+            alt=""
+            aria-hidden="true"
+          />
+          Contact us
+        </a>
+      </div>
+    </header>
+
+    <aside
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-hidden="true"
+    >
+      <div class="mobile-menu__panel">
+        <div class="mobile-menu__header">
+          <a
+            class="logo mobile-menu__logo"
+            href="#top"
+          >
+            Bakerlab
+          </a>
+
+          <button
+            class="mobile-menu__close"
+            type="button"
+            aria-label="Close menu"
+          >
+            <img
+              class="mobile-menu__close-icon"
+              src="data:image/svg+xml,%3csvg%20width='13'%20height='13'%20viewBox='0%200%2013%2013'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M6.364%204.95L11.314%200L12.728%201.414L7.778%206.364L12.728%2011.314L11.314%2012.728L6.364%207.778L1.414%2012.728L0%2011.314L4.95%206.364L0%201.414L1.414%200L6.364%204.95Z'%20fill='%231C1A26'/%3e%3c/svg%3e"
+              alt=""
+              aria-hidden="true"
+            />
+          </button>
+        </div>
+
+        <nav
+          class="mobile-menu__nav"
+          aria-label="Mobile navigation"
+        >
+          <a
+            class="mobile-menu__link"
+            href="#products"
+          >
+            Products
+          </a>
+          <a
+            class="mobile-menu__link"
+            href="#about"
+          >
+            About Us
+          </a>
+          <a
+            class="mobile-menu__link"
+            href="#blog"
+          >
+            Blog
+          </a>
+          <a
+            class="mobile-menu__link mobile-menu__link--accent"
+            href="#contact"
+          >
+            Contact us
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero">
+        <div class="hero__inner">
+          <p class="hero__eyebrow">
+            We bake your fantasies — croissants,
+            cakes, cookies, and cupcakes.
+          </p>
+
+          <h1 class="hero__title">Creative Bakery</h1>
+
+          <a
+            class="button hero__button"
+            href="#about"
+          >
+            <span
+              class="button__icon"
+              aria-hidden="true"
+            ></span>
+            Learn more
+          </a>
+
+          <div
+            class="hero__visual"
+            aria-hidden="true"
+          >
+            <img
+              class="hero__image"
+              src="/layout_creativeBakery/assets/cookie-hero-BdY4-tau.svg"
+              alt="Chocolate chip cookie"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="products"
+        id="products"
+      >
+        <div class="container">
+          <h2 class="section-title">What we bake</h2>
+          <p class="section-description">
+            We can customize our cookies right for your needs. Just imagine it.
+          </p>
+
+          <div class="products__grid">
+            <article class="product-card">
+              <a
+                class="product-card__image-link"
+                href="#contact"
+                aria-label="Order oatmeal cookies cake"
+              >
+                <img
+                  class="product-card__image"
+                  src="/layout_creativeBakery/assets/product-01-Co0hkmSK.jpg"
+                  alt="Oatmeal cookies cake with orange slices"
+                />
+              </a>
+              <p class="product-card__category">Cakes</p>
+              <h3 class="product-card__title">
+                Oatmeal cookies with golden raisins, orange zest and chocolate
+                chips
+              </h3>
+              <a
+                class="product-card__link"
+                href="#contact"
+              >
+                <img
+                  class="product-card__icon"
+                  src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12.172%206.778L6.808%201.414L8.222%200L16%207.778L8.222%2015.556L6.808%2014.142L12.172%208.778H0V6.778H12.172Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                  alt=""
+                  aria-hidden="true"
+                />
+                Order
+              </a>
+            </article>
+
+            <article class="product-card">
+              <a
+                class="product-card__image-link"
+                href="#contact"
+                aria-label="Order chocolate biscuit cake"
+              >
+                <img
+                  class="product-card__image"
+                  src="/layout_creativeBakery/assets/product-02-BMc-QkYW.jpg"
+                  alt="Chocolate biscuit coffee cake with almonds and chocolate"
+                />
+              </a>
+              <p class="product-card__category">Cakes</p>
+              <h3 class="product-card__title">
+                Chocolate biscuit coffee cake topped with a buttercream and
+                powder
+              </h3>
+              <a
+                class="product-card__link"
+                href="#contact"
+              >
+                <img
+                  class="product-card__icon"
+                  src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12.172%206.778L6.808%201.414L8.222%200L16%207.778L8.222%2015.556L6.808%2014.142L12.172%208.778H0V6.778H12.172Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                  alt=""
+                  aria-hidden="true"
+                />
+                Order
+              </a>
+            </article>
+
+            <article class="product-card">
+              <a
+                class="product-card__image-link"
+                href="#contact"
+                aria-label="Order light glazed donuts"
+              >
+                <img
+                  class="product-card__image"
+                  src="/layout_creativeBakery/assets/product-03-D4NHaLoX.jpg"
+                  alt="Glazed donuts on plates"
+                />
+              </a>
+              <p class="product-card__category">Donuts</p>
+              <h3 class="product-card__title">
+                Light multi-layered croissant strewn with cinnamon and almond
+                bits
+              </h3>
+              <a
+                class="product-card__link"
+                href="#contact"
+              >
+                <img
+                  class="product-card__icon"
+                  src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12.172%206.778L6.808%201.414L8.222%200L16%207.778L8.222%2015.556L6.808%2014.142L12.172%208.778H0V6.778H12.172Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                  alt=""
+                  aria-hidden="true"
+                />
+                Order
+              </a>
+            </article>
+
+            <article class="product-card">
+              <a
+                class="product-card__image-link"
+                href="#contact"
+                aria-label="Order coconut and nuts donut"
+              >
+                <img
+                  class="product-card__image"
+                  src="/layout_creativeBakery/assets/product-04-C1hro7lK.jpg"
+                  alt="White glazed donut with walnuts and coconut"
+                />
+              </a>
+              <p class="product-card__category">Donuts</p>
+              <h3 class="product-card__title">
+                Light multi-layered croissant strewn with coconut and nuts
+              </h3>
+              <a
+                class="product-card__link"
+                href="#contact"
+              >
+                <img
+                  class="product-card__icon"
+                  src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12.172%206.778L6.808%201.414L8.222%200L16%207.778L8.222%2015.556L6.808%2014.142L12.172%208.778H0V6.778H12.172Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                  alt=""
+                  aria-hidden="true"
+                />
+                Order
+              </a>
+            </article>
+
+            <article class="product-card">
+              <a
+                class="product-card__image-link"
+                href="#contact"
+                aria-label="Order chocolate cake"
+              >
+                <img
+                  class="product-card__image"
+                  src="/layout_creativeBakery/assets/product-05-CfA75yA-.jpg"
+                  alt="Chocolate cake with powdered sugar"
+                />
+              </a>
+              <p class="product-card__category">Cakes</p>
+              <h3 class="product-card__title">
+                Chocolate salted caramel, vanilla fruit pebbles
+              </h3>
+              <a
+                class="product-card__link"
+                href="#contact"
+              >
+                <img
+                  class="product-card__icon"
+                  src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12.172%206.778L6.808%201.414L8.222%200L16%207.778L8.222%2015.556L6.808%2014.142L12.172%208.778H0V6.778H12.172Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                  alt=""
+                  aria-hidden="true"
+                />
+                Order
+              </a>
+            </article>
+
+            <article
+              class="product-card"
+              id="blog"
+            >
+              <a
+                class="product-card__image-link"
+                href="#contact"
+                aria-label="Order assorted cookies"
+              >
+                <img
+                  class="product-card__image"
+                  src="/layout_creativeBakery/assets/product-06-Bi88NxXZ.jpg"
+                  alt="Assorted cookies on pink background"
+                />
+              </a>
+              <p class="product-card__category">Cookies</p>
+              <h3 class="product-card__title">
+                Oatmeal cookies with golden raisins, orange zest and chocolate
+                chips
+              </h3>
+              <a
+                class="product-card__link"
+                href="#contact"
+              >
+                <img
+                  class="product-card__icon"
+                  src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M12.172%206.778L6.808%201.414L8.222%200L16%207.778L8.222%2015.556L6.808%2014.142L12.172%208.778H0V6.778H12.172Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                  alt=""
+                  aria-hidden="true"
+                />
+                Order
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="about"
+        id="about"
+      >
+        <div class="container about__container">
+          <div class="about__heading">
+            <h2 class="section-title section-title--about">
+              Few words about us
+            </h2>
+          </div>
+
+          <div class="about__content">
+            <p class="about__text">
+              Like many design teams, Onfido made the transition from Abstract +
+              Sketch, to Figma in the last couple of years. One of the common
+              resistance points internally before making that switch, was
+              Figma’s lack of pull-by-changing. That Abstract enabled. The
+              design team had come to rely on branching and had built a lot of
+              our processes around it.
+            </p>
+          </div>
+
+          <img
+            class="about__crumbs"
+            src="/layout_creativeBakery/assets/crumbs-decor-BV7VbCnm.svg"
+            alt=""
+            aria-hidden="true"
+          />
+
+          <div class="about__stats">
+            <article class="stat-card">
+              <h3 class="stat-card__value">2015</h3>
+              <p class="stat-card__label">Foundation year</p>
+            </article>
+
+            <article class="stat-card">
+              <h3 class="stat-card__value">23</h3>
+              <p class="stat-card__label">Stores</p>
+            </article>
+
+            <article class="stat-card">
+              <h3 class="stat-card__value">155</h3>
+              <p class="stat-card__label">Companies</p>
+            </article>
+
+            <article class="stat-card">
+              <h3 class="stat-card__value">10k+</h3>
+              <p class="stat-card__label">Clients</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div
+        id="terms"
+        hidden
+      ></div>
+    </main>
+
+    <footer
+      class="footer"
+      id="contact"
+    >
+      <div class="container footer__container">
+        <div class="footer__brand">
+          <a
+            class="footer__logo-link"
+            href="#top"
+            aria-label="Creative Bakery home"
+          >
+            <img
+              class="footer__logo"
+              src="/layout_creativeBakery/assets/logo-footer-DFEqvRAe.svg"
+              alt="Bakerlab logo"
+            />
+          </a>
+
+          <nav
+            class="footer__nav"
+            aria-label="Footer navigation"
+          >
+            <p class="footer__title">Menu</p>
+            <ul class="footer__menu-list">
+              <li>
+                <a
+                  class="footer__menu-link"
+                  href="#products"
+                >
+                  Products
+                </a>
+              </li>
+              <li>
+                <a
+                  class="footer__menu-link"
+                  href="#about"
+                >
+                  About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  class="footer__menu-link"
+                  href="#blog"
+                >
+                  Blog
+                </a>
+              </li>
+              <li>
+                <a
+                  class="footer__menu-link"
+                  href="#terms"
+                >
+                  Terms &amp; Privacy
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="footer__socials">
+            <a
+              class="footer__social-link"
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Facebook"
+            >
+              <img
+                src="data:image/svg+xml,%3csvg%20width='11'%20height='20'%20viewBox='0%200%2011%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M7%2011.5H9.5L10.5%207.5H7V5.5C7%204.47%207%203.5%209%203.5H10.5V0.14C10.174%200.0970001%208.943%200%207.643%200C4.928%200%203%201.657%203%204.7V7.5H0V11.5H3V20H7V11.5Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                alt=""
+              />
+            </a>
+            <a
+              class="footer__social-link"
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+            >
+              <img
+                src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M10%200C12.717%200%2013.056%200.00999994%2014.122%200.0599999C15.187%200.11%2015.912%200.277%2016.55%200.525C17.21%200.779%2017.766%201.123%2018.322%201.678C18.8305%202.1779%2019.224%202.78259%2019.475%203.45C19.722%204.087%2019.89%204.813%2019.94%205.878C19.987%206.944%2020%207.283%2020%2010C20%2012.717%2019.99%2013.056%2019.94%2014.122C19.89%2015.187%2019.722%2015.912%2019.475%2016.55C19.2247%2017.2178%2018.8311%2017.8226%2018.322%2018.322C17.822%2018.8303%2017.2173%2019.2238%2016.55%2019.475C15.913%2019.722%2015.187%2019.89%2014.122%2019.94C13.056%2019.987%2012.717%2020%2010%2020C7.283%2020%206.944%2019.99%205.878%2019.94C4.813%2019.89%204.088%2019.722%203.45%2019.475C2.78233%2019.2245%202.17753%2018.8309%201.678%2018.322C1.16941%2017.8222%200.775931%2017.2175%200.525%2016.55C0.277%2015.913%200.11%2015.187%200.0599999%2014.122C0.0129999%2013.056%200%2012.717%200%2010C0%207.283%200.00999994%206.944%200.0599999%205.878C0.11%204.812%200.277%204.088%200.525%203.45C0.775236%202.78218%201.1688%202.17732%201.678%201.678C2.17767%201.16923%202.78243%200.775729%203.45%200.525C4.088%200.277%204.812%200.11%205.878%200.0599999C6.944%200.0129999%207.283%200%2010%200ZM10%205C8.67392%205%207.40215%205.52678%206.46447%206.46447C5.52678%207.40215%205%208.67392%205%2010C5%2011.3261%205.52678%2012.5979%206.46447%2013.5355C7.40215%2014.4732%208.67392%2015%2010%2015C11.3261%2015%2012.5979%2014.4732%2013.5355%2013.5355C14.4732%2012.5979%2015%2011.3261%2015%2010C15%208.67392%2014.4732%207.40215%2013.5355%206.46447C12.5979%205.52678%2011.3261%205%2010%205ZM16.5%204.75C16.5%204.41848%2016.3683%204.10054%2016.1339%203.86612C15.8995%203.6317%2015.5815%203.5%2015.25%203.5C14.9185%203.5%2014.6005%203.6317%2014.3661%203.86612C14.1317%204.10054%2014%204.41848%2014%204.75C14%205.08152%2014.1317%205.39946%2014.3661%205.63388C14.6005%205.8683%2014.9185%206%2015.25%206C15.5815%206%2015.8995%205.8683%2016.1339%205.63388C16.3683%205.39946%2016.5%205.08152%2016.5%204.75ZM10%207C10.7956%207%2011.5587%207.31607%2012.1213%207.87868C12.6839%208.44129%2013%209.20435%2013%2010C13%2010.7956%2012.6839%2011.5587%2012.1213%2012.1213C11.5587%2012.6839%2010.7956%2013%2010%2013C9.20435%2013%208.44129%2012.6839%207.87868%2012.1213C7.31607%2011.5587%207%2010.7956%207%2010C7%209.20435%207.31607%208.44129%207.87868%207.87868C8.44129%207.31607%209.20435%207%2010%207Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                alt=""
+              />
+            </a>
+            <a
+              class="footer__social-link footer__social-link--twitter"
+              href="https://x.com/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Twitter / X"
+            >
+              <img
+                class="footer__social-image footer__social-image--default"
+                src="data:image/svg+xml,%3csvg%20width='21'%20height='17'%20viewBox='0%200%2021%2017'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M20.383%201.96745C19.6196%202.30514%2018.81%202.52692%2017.981%202.62545C18.8548%202.10288%2019.5087%201.28046%2019.821%200.31145C19.001%200.79945%2018.102%201.14145%2017.165%201.32645C16.5356%200.653029%2015.7014%200.206413%2014.792%200.0560348C13.8826%20-0.0943437%2012.9489%200.0599411%2012.1363%200.494903C11.3236%200.929865%2010.6774%201.62113%2010.2981%202.46124C9.91884%203.30135%209.82775%204.24323%2010.039%205.14045C8.37611%205.0571%206.74933%204.62497%205.26429%203.87211C3.77924%203.11925%202.46913%202.0625%201.419%200.77045C1.04729%201.4089%200.851955%202.13468%200.853%202.87345C0.853%204.32345%201.591%205.60445%202.713%206.35445C2.04901%206.33355%201.39963%206.15423%200.819%205.83145V5.88345C0.8192%206.84915%201.15337%207.78507%201.76485%208.53251C2.37633%209.27995%203.22748%209.79293%204.174%209.98445C3.55761%2010.1515%202.91131%2010.1761%202.284%2010.0564C2.55087%2010.8877%203.07101%2011.6146%203.77159%2012.1356C4.47218%2012.6565%205.31813%2012.9452%206.191%2012.9614C5.32348%2013.6428%204.33018%2014.1464%203.26788%2014.4436C2.20558%2014.7408%201.09513%2014.8257%200%2014.6934C1.9117%2015.9229%204.1371%2016.5756%206.41%2016.5734C14.103%2016.5734%2018.31%2010.2005%2018.31%204.67345C18.31%204.49345%2018.305%204.31145%2018.297%204.13345C19.1159%203.54162%2019.8226%202.80847%2020.384%201.96845L20.383%201.96745Z'%20fill='%23F9512E'/%3e%3c/svg%3e"
+                alt=""
+              />
+              <img
+                class="footer__social-image footer__social-image--hover"
+                src="data:image/svg+xml,%3csvg%20width='21'%20height='17'%20viewBox='0%200%2021%2017'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M20.383%201.96745C19.6196%202.30514%2018.81%202.52692%2017.981%202.62545C18.8548%202.10288%2019.5087%201.28046%2019.821%200.31145C19.001%200.79945%2018.102%201.14145%2017.165%201.32645C16.5356%200.653029%2015.7014%200.206413%2014.792%200.0560348C13.8826%20-0.0943437%2012.9489%200.0599411%2012.1363%200.494903C11.3236%200.929865%2010.6774%201.62113%2010.2981%202.46124C9.91884%203.30135%209.82775%204.24323%2010.039%205.14045C8.37611%205.0571%206.74933%204.62497%205.26429%203.87211C3.77924%203.11925%202.46913%202.0625%201.419%200.77045C1.04729%201.4089%200.851955%202.13468%200.853%202.87345C0.853%204.32345%201.591%205.60445%202.713%206.35445C2.04901%206.33355%201.39963%206.15423%200.819%205.83145V5.88345C0.8192%206.84915%201.15337%207.78507%201.76485%208.53251C2.37633%209.27995%203.22748%209.79293%204.174%209.98445C3.55761%2010.1515%202.91131%2010.1761%202.284%2010.0564C2.55087%2010.8877%203.07101%2011.6146%203.77159%2012.1356C4.47218%2012.6565%205.31813%2012.9452%206.191%2012.9614C5.32348%2013.6428%204.33018%2014.1464%203.26788%2014.4436C2.20558%2014.7408%201.09513%2014.8257%200%2014.6934C1.9117%2015.9229%204.1371%2016.5756%206.41%2016.5734C14.103%2016.5734%2018.31%2010.2005%2018.31%204.67345C18.31%204.49345%2018.305%204.31145%2018.297%204.13345C19.1159%203.54162%2019.8226%202.80847%2020.384%201.96845L20.383%201.96745Z'%20fill='white'/%3e%3c/svg%3e"
+                alt=""
+              />
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__contact-block">
+          <h2 class="footer__heading">Contact us</h2>
+
+          <div class="footer__columns">
+            <div>
+              <p class="footer__title">Call us</p>
+              <ul class="footer__contact-list">
+                <li>
+                  <a
+                    class="footer__contact-link"
+                    href="tel:+6205550129"
+                  >
+                    (629) 555-0129
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="footer__contact-link"
+                    href="tel:+6035550123"
+                  >
+                    (603) 555-0123
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="footer__contact-link"
+                    href="tel:+7045550127"
+                  >
+                    (704) 555-0127
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="footer__title">Email us</p>
+              <a
+                class="footer__contact-link"
+                href="mailto:bakerlab@example.com"
+              >
+                bakerlab@example.com
+              </a>
+            </div>
+          </div>
+
+          <p class="footer__copyright">© Bakerlab 2022</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
